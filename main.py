@@ -1,0 +1,1 @@
+print("Welcome to my pomodoro study app!")
